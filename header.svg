@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title">
+<title id="title">tteddy03 · Computer Vision, Backend and Product Design</title>
+<defs>
+  <linearGradient id="sky" x2="1" y2=".35"><stop stop-color="#091829"/><stop offset="1" stop-color="#16374c"/></linearGradient>
+  <pattern id="mesh" width="32" height="32" patternUnits="userSpaceOnUse"><circle r="1.3" cx="2" cy="2" fill="#497083"/></pattern>
+  <linearGradient id="road" x2="0" y2="1"><stop stop-color="#487887"/><stop offset="1" stop-color="#badbd8"/></linearGradient>
+</defs>
+<rect width="1200" height="260" rx="16" fill="url(#sky)"/>
+<path fill="url(#mesh)" d="M651 0h549v260H651z" opacity=".65"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="54" y="62" font-family="monospace" font-size="18" fill="#70f2c6" letter-spacing="3">ENGINEERING  /  PORTFOLIO</text>
+ <text x="49" y="157" font-weight="700" font-size="89" fill="#f5fafc" letter-spacing="-3">tteddy03</text>
+ <text x="54" y="211" font-size="26" fill="#c5dce6">Computer Vision　 /　 Backend　 /　 Product Design</text>
+</g>
+<path d="M689 260 908 125h94l178 135" fill="#0c2034"/>
+<path d="M731 260 912 130M1131 260 1001 130" fill="none" stroke="#45697a" stroke-width="2"/>
+<g fill="url(#road)">
+<path d="M908 142h96l6 5H902z"/><path d="M892 155h126l9 8H882z"/><path d="M868 174h170l13 11H854z"/><path d="M832 201h235l20 18H808z"/><path d="M780 240h327l21 20H753z"/>
+</g>
+<path d="M1090 94v146" stroke="#617b91" stroke-width="9"/>
+<rect x="1054" y="37" width="72" height="100" rx="11" fill="#061523" stroke="#577586" stroke-width="3"/>
+<g stroke="#74f3c5" stroke-width="3" fill="none"><path d="M1038 48V21h26m51 0h27v27m0 80v26h-27m-51 0h-26v-26"/></g>
+<g fill="#74f3c5"><circle cx="1095" cy="59" r="8"/><path d="M1082 92l8-18 10 14 10 2m-38-4 6-10 12-3m-14 43 12-13 3-16 6 13 9 16" fill="none" stroke="#74f3c5" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/></g>
+</svg>
