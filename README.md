@@ -15,7 +15,7 @@
 휴대폰이 보낸 영상을 노트북에서 판정하는 [HTTPS 서버](https://github.com/kyobak/teamproject_aix_team09/pull/47)를 구현했습니다. 새 프레임이 일정 시간 들어오지 않으면 이전 판정을 만료하도록 했습니다. 안드로이드 폰에서 전송을 멈춘 뒤 서버가 `UNKNOWN`을 반환하는 것까지 확인했습니다.
 
 - **실기기 테스트** · 같은 Wi-Fi에서 JPEG 30장을 전송했을 때 규칙 기반 검출기의 요청·응답 왕복 시간 중앙값은 **105.2ms**였습니다.
-- **[내가 비교한 두 검출기](https://github.com/kyobak/teamproject_aix_team09/pull/51)** · 영상 12개에서 신호 위치와 색을 모두 맞힌 프레임 비율은 규칙 기반 방식이 **83.0%**, 사전 학습된 YOLO11n이 **16.8%**였습니다.
+- **[내가 비교한 두 검출기](https://github.com/kyobak/teamproject_aix_team09/pull/51)** · 영상 12개에서 신호 위치와 색을 모두 맞힌 프레임 비율은 규칙 기반 방식이 **83.0%**, 사전 학습된 YOLO11n이 <strong>16.8%</strong>였습니다.
 - **[팀의 최종 시연 모델](https://github.com/kyobak/teamproject_aix_team09/blob/main/docs/eval.md)** · 같은 영상에서 D2는 **90.8%**(4,852/5,344프레임)를 맞혔습니다. 이 수치는 영상 속 신호 판정에 한정됩니다.
 
 <details>
